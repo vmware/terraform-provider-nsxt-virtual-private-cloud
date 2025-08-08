@@ -1,5 +1,15 @@
 # terraform-provider-nsxt-virtual-private-cloud
 
+> [!IMPORTANT]
+>
+> **This project has been archived.**
+>
+> As the project is now archived, there will be no further updates or active
+> maintenance for this Terraform provider.
+>
+> Please transition to using the NSX VPC capabilities introduced in the
+> [Terraform Provider for VMware NSX](https://registry.terraform.io/providers/vmware/nsxt/latest/docs).
+
 This is the repository for VMware's NSX-T Virtual Private Cloud Terraform Provider, which one can use with
 Terraform to work with [VMware NSX-T][vmware-nsxt].
 
